@@ -8,13 +8,5 @@
   <img src="https://img.shields.io/badge/Status-Shipping-2ea44f?style=flat&logo=github&logoColor=white" alt="Status" />
 </p>
 
-I build Android apps and the infrastructure behind them.<br>
-Infrastructure as code · Automation first · Built to stay up
+I build Android apps and contribute to open source projects
 
-<p>
-  <a href="https://github.com/stats-organization/github-stats-extended"><img align="left" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Sibtainocn&layout=compact&hide=javascript,html,css" alt="Top Langs" /></a>
-    <a href="https://github.com/stats-organization/github-stats-extended"><img align="top" src="https://github-stats-extended.vercel.app/api?username=Sibtainocn&show_icons=true&hide=commits,prs,issues,contribs&hide_rank=true&hide_title=true&card_width=300" alt="Stars" /></a>
-  <br/><sub><sub>&nbsp;</sub></sub><br/>
-  <a href="https://github.com/stats-organization/github-stats-extended"><img align="top" src="https://github-stats-extended.vercel.app/api?username=Sibtainocn&show_icons=true&hide=stars,commits,issues,contribs&hide_rank=true&hide_title=true&card_width=300" alt="Pull Requests" /></a>
-</p>
-<br clear="left"/>
