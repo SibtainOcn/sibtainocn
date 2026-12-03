@@ -8,6 +8,7 @@
   <img src="https://img.shields.io/badge/Status-Shipping-2ea44f?style=flat&logo=github&logoColor=white" alt="Status" />
 </p>
 
-<p align="center">
-  I build Android apps and contribute to open source projects
+<p align="center">  
+I build Android Software and the infrastructure behind them.<br>
+Infrastructure as code · Automation first · Built to stay up
 </p>
