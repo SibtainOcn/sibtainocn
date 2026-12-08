@@ -10,7 +10,7 @@
 Welcome to my profile.
 
 I'm a software developer who mostly works with Android, Kotlin, Go, and Python, with a fair amount of knowledge in many other languages and fields
-I enjoy building reliable softwares and tools that people actually use.
+I enjoy building reliable software and tools that make people's lives easier and impactful
 
 If you find my work valuable or inspired you, feel free to reach out on Discord [asyncpineapple](https://discord.com/users/1481304234728362146) or support me financially:
 - [GitHub Sponsors](https://github.com/sponsors/SibtainOcn)
