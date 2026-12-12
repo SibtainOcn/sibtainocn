@@ -6,7 +6,7 @@
   <img src="https://img.shields.io/badge/Infra-Go%20%7C%20Python-00ADD8?style=flat&logo=go&logoColor=white" alt="Infra" />
 </p>
 
-## Hello, World!
+## Hello, Stranger!
 Welcome to my profile.
 
 I'm a software developer who mostly works with Android, Kotlin, Go, and Python, with a fair amount of knowledge in many fields
