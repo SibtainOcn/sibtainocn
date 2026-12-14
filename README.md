@@ -1,8 +1,9 @@
-<p align="center">
+<p>
   <img src="https://visitor-badge.laobi.icu/badge?page_id=SibtainOcn.SibtainOcn&left_text=Profile%20views&left_color=gray&right_color=%230e75b6" alt="Profile views" />
   <img src="https://img.shields.io/badge/Android-Kotlin-2563EB?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Infra-Go%20%7C%20Python-00ADD8?style=flat&logo=go&logoColor=white" alt="Infra" />
 </p>
+
 
 ## Hello, Stranger!
 Welcome to my profile.
