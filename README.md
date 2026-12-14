@@ -1,5 +1,3 @@
-<img src="sibtainocn-banner.webp" alt="Sibtainocn banner" />
-
 <p align="center">
   <img src="https://visitor-badge.laobi.icu/badge?page_id=SibtainOcn.SibtainOcn&left_text=Profile%20views&left_color=gray&right_color=%230e75b6" alt="Profile views" />
   <img src="https://img.shields.io/badge/Android-Kotlin-2563EB?style=flat&logo=kotlin&logoColor=white" alt="Kotlin" />
