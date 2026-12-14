@@ -8,7 +8,7 @@
 ## Hello, Stranger!
 Welcome to my profile.
 
-I'm a software developer who mostly works with Android, Kotlin, Go, and Python, with a fair amount of knowledge in many fields
+I'm a software developer who mostly works on Android apps and infrastructure tools, with a fair amount of knowledge in many fields.
 I enjoy building reliable software and tools that make people's lives easier and impactful
 
 If you find my work valuable or inspired you, feel free to reach out on Discord [asyncpineapple](https://discord.com/users/1481304234728362146) or support me financially:
